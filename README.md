@@ -70,6 +70,8 @@ pip install -r requirements.txt
 python hull_inspection_ai/cli.py --image data/test_images/sample1.jpg
 ```
 
+The sample image is a NASA photograph of damaged Space Shuttle thermal protection tiles (public domain, courtesy of NASA).
+
 ---
 
 ## 🔬 Development Status

@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+*venv/
+.venv/
+# Logs and traces
+*.log
+gstshark_*/
+# Editor
+.vscode/
+.DS_Store
